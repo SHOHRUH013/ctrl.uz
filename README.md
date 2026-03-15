@@ -11,3 +11,4 @@ Frontend starter project for CTRL.uz landing page.
 Just open `index.html` in your browser.
 # ctrl.uz
 # ctrl.uz
+# ctrl.uz
